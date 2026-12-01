@@ -1,0 +1,6 @@
+Role: Junior AI & Backend Software Engineer
+Requirements:
+- Strong proficiency in Python and building scalable REST APIs.
+- Hands-on experience with NLP, Machine Learning, and Prompt Engineering.
+- Familiarity with version control using Git and GitHub on Linux environments.
+- Bonus: Experience with Docker, AWS, and SQL databases.

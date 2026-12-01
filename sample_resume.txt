@@ -1,0 +1,6 @@
+Athar Sayeed Khan
+B.Tech CSE (AI & ML) Student
+Skills: Python, C, C++, JavaScript, HTML5, CSS3, Node.js, REST APIs, NLP, Prompt Engineering, Git, GitHub, Linux, VS Code.
+Projects:
+- LPU Admission Guidance Portal using HTML5, CSS3, JavaScript.
+- Automated Resume Evaluation Prototype using Python and NLP text matching.
